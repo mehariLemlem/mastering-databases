@@ -228,3 +228,5 @@ temp/
 scratch/
 .cache/
 
+.vscode/
+
